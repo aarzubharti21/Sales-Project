@@ -10,7 +10,7 @@ The primary objective of this project was to develop a comprehensive sales monit
 
 ## Analysis Done
 
-The file in which the analysis is done is Sales Dashboard.xlsx
+> The file in which the analysis is done is **Sales Dashboard.xlsx**
 
 A structured data preparation and dashboard development approach was implemented to ensure accurate reporting and meaningful business insights. The core analytical phases included:
 
